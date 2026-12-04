@@ -1,16 +1,18 @@
-## Hi there 👋
+# Olá, eu sou o Lucas
 
-<!--
-**lucaslh33/lucaslh33** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desenvolvo aplicações desktop e web com C# e .NET.
 
-Here are some ideas to get you started:
+## Tecnologias
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-5C2D91?style=for-the-badge&logo=dotnet&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-A4262C?style=for-the-badge)
+![HTML5](https://img.shields.io/badge/HTML5-A93619?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-663399?style=for-the-badge&logo=css&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-2F2E20?style=for-the-badge&logo=javascript&logoColor=white)
+
+## Projetos
+
+- [ViaHub](https://github.com/lucaslh33/ViaHub) · Aplicação web para organizar excursões, com ASP.NET Core e SQL Server.
+- [E-Commerce](https://github.com/lucaslh33/E-Commerce) · Aplicativo desktop de gestão de loja com Windows Forms e SQL Server.
